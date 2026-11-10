@@ -205,7 +205,7 @@ export function OrganizationJsonLd() {
       name: "West Balkan Distribution Doo",
       address: {
         "@type": "PostalAddress",
-        streetAddress: "Augusta Cesarca 5",
+        streetAddress: "Cara Iraklija 5",
         postalCode: "11050",
         addressLocality: "Belgrade",
         addressCountry: "RS",

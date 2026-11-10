@@ -91,7 +91,7 @@ export const OFFICES = [
   },
   {
     name: "West Balkan Distribution Doo",
-    streetAddress: "Augusta Cesarca 5",
+    streetAddress: "Cara Iraklija 5",
     postalCode: "11050",
     addressLocality: "Belgrade",
     addressCountry: "RS",

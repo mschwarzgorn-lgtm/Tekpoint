@@ -2457,7 +2457,7 @@ export const company={
   },
   "rs": {
     "company": "West Balkan Distribution Doo",
-    "street": "Augusta Cesarca 5",
+    "street": "Cara Iraklija 5",
     "city": "11050 Belgrade",
     "cityDe": "11050 Belgrad",
     "country": {
