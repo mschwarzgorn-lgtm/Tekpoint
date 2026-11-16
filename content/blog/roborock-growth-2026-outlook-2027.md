@@ -1,5 +1,5 @@
 ---
-title: "Roborock's growth in 2026 and the opportunity ahead in 2027"
+title: "Roborock: the 2027 outlook"
 date: "2026-11-16"
 excerpt: "Reported growth, H1 global leadership and an evolving product portfolio put Roborock's long-term opportunity in focus."
 category: "Product & Distribution"
