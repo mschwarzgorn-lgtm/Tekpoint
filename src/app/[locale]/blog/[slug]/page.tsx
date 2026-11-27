@@ -131,7 +131,7 @@ export default async function BlogPostPage({
               Blog
             </a>
             <span className="mx-2">/</span>
-            <span className="text-gray-300 truncate">{post.title}</span>
+            <span className={post.slug === "unido-agibot-embodied-ai-industrial-innovation" ? "text-gray-300 whitespace-normal break-words" : "text-gray-300 truncate"}>{post.title}</span>
           </nav>
 
           <span
